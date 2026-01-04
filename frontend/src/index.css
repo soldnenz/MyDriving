@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+  color: #131111;
+  background-color: #ffffff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F4F4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F7944A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FAB888;
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Focus styles for accessibility */
+*:focus {
+  outline: 2px solid #F7944A;
+  outline-offset: 2px;
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #3B82F6 0%, #6366F1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .bg-gradient-primary {
+    background: linear-gradient(135deg, #3B82F6 0%, #6366F1 100%);
+  }
+  
+  .bg-gradient-secondary {
+    background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+  }
+  
+  .shadow-soft {
+    box-shadow: 0 4px 20px rgba(59, 130, 246, 0.15);
+  }
+  
+  .shadow-soft-lg {
+    box-shadow: 0 10px 40px rgba(59, 130, 246, 0.2);
+  }
+  
+  .shadow-card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  }
+  
+  .shadow-card-lg {
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+  }
+}
+
+/* Ant Design Steps custom styles */
+.ant-steps-item-title {
+  white-space: normal !important;
+  word-break: break-word !important;
+  line-height: 1.4 !important;
+  padding-right: 0 !important;
+}
+
+.ant-steps-item-content {
+  max-width: 100% !important;
+}
+
+.ant-steps-horizontal .ant-steps-item {
+  padding-right: 0 !important;
+  overflow: visible !important;
+}
+
+.ant-steps-horizontal .ant-steps-item-title {
+  max-width: none !important;
+  white-space: normal !important;
+}
+
+/* Select and Option styles */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+select:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+select option {
+  background-color: white;
+  color: #1e293b;
+  padding: 8px 12px;
+}
+
+select option:checked,
+select option:focus {
+  background-color: #eff6ff;
+  color: #1e40af;
+  font-weight: 500;
+}
+
+select option:hover {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+select option:disabled {
+  color: #94a3b8;
+  background-color: #f1f5f9;
+}
+
+/* Для раскрытого select */
+select:focus option {
+  background-color: white;
+}
+
+select:focus option:checked {
+  background-color: #eff6ff;
+  color: #1e40af;
+}

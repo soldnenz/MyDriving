@@ -1,0 +1,357 @@
+{
+  "app": {
+    "title": "My Driving",
+    "subtitle": "Автошкола нового поколения"
+  },
+  "navigation": {
+    "home": "Главная",
+    "booking": "Записаться",
+    "instructors": "Инструкторы",
+    "about": "О нас",
+    "contact": "Контакты"
+  },
+  "auth": {
+    "login": {
+      "tab": "Вход"
+    }
+  },
+  "hero": {
+    "badge": "1000+ довольных учеников",
+    "title": "Научись водить с лучшими инструкторами",
+    "subtitle": "Современный подход к обучению вождению",
+    "description": "Индивидуальные занятия, гибкий график и профессиональные инструкторы. Получи права быстро и безопасно.",
+    "features": {
+      "easy": "Простое обучение",
+      "flexible": "Гибкий график",
+      "reliable": "Надежные инструкторы",
+      "convenient": "Удобные локации"
+    },
+    "cta": "Начать обучение",
+    "viewSchedule": "Посмотреть расписание",
+    "testimonial": {
+      "quote": "Отличная автошкола! Инструктор очень терпеливый и объясняет все понятно.",
+      "author": "Айгуль К., выпускница 2023"
+    }
+  },
+  "features": {
+    "title": "Почему выбирают нас",
+    "stats": {
+      "bookings": "записей в месяц",
+      "clients": "довольных клиентов"
+    },
+    "items": {
+      "booking": {
+        "title": "Простая запись",
+        "description": "Записывайтесь на занятия онлайн в удобное время"
+      }
+    }
+  },
+  "common": {
+    "back": "Назад",
+    "next": "Далее",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "save": "Сохранить",
+    "logout": "Выйти",
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "success": "Успешно",
+    "retry": "Повторить"
+  },
+  "header": {
+    "myPractice": "Моя практика",
+    "book": "Записаться",
+    "history": "История",
+    "profile": "Профиль",
+    "notifications": "Уведомления",
+    "markAllAsRead": "Отметить всё прочитанным",
+    "allNotifications": "Все уведомления"
+  },
+  "home": {
+    "progress": {
+      "package": "Пакет",
+      "until": "до",
+      "remaining": "осталось"
+    },
+    "upcoming": {
+      "at": "в",
+      "address": "Адрес",
+      "reschedule": "Перенести",
+      "cancel": "Отменить",
+      "cancelPolicy": "Отмена возможна ≥24 часа до начала",
+      "price": "₸",
+      "includedInPackage": "входит в пакет"
+    },
+    "bookCta": "Записаться",
+    "emptyState": "У вас нет запланированных занятий",
+    "error": "Не удалось загрузить. Повторить"
+  },
+  "booking": {
+    "step": "Шаг",
+    "of": "из",
+    "transmission": {
+      "title": "Трансмиссия",
+      "automatic": "АКПП",
+      "manual": "МКПП"
+    },
+    "school": {
+      "title": "Автошкола",
+      "noSchool": "Без школы (только разовые)",
+      "placeholder": "Выберите автошколу"
+    },
+    "packages": {
+      "title": "Пакеты",
+      "lessons": "занятий",
+      "days": "дней",
+      "select": "Выбрать",
+      "or": "или",
+      "singleTitle": "Разовое занятие",
+      "priceRange": "от {min} до {max} ₸",
+      "priceTip": "Точная цена — на шаге выбора инструктора",
+      "noPackages": "У выбранной школы нет пакетов под выбранный фильтр"
+    },
+    "calendar": {
+      "filters": {
+        "morning": "Утро",
+        "day": "День",
+        "evening": "Вечер",
+        "onlyAvailable": "Только свободные"
+      },
+      "price": "{price} ₸ / занятие",
+      "includedInPackage": "Входит в пакет"
+    },
+    "confirmation": {
+      "title": "Подтвердить запись",
+      "deduction": "спишется 1 занятие",
+      "success": "Заявка отправлена. Статус: ожидает подтверждения",
+      "slotTaken": "Слот только что заняли. Выберите другое время",
+      "connectionProblem": "Проблема связи. Проверяем статус..."
+    }
+  },
+  "history": {
+    "tabs": {
+      "upcoming": "Предстоящие",
+      "past": "Прошедшие"
+    },
+    "rate": "Оценить",
+    "package": "Пакет"
+  },
+  "profile": {
+    "personalInfo": "Личная информация",
+    "fullName": "ФИО",
+    "phone": "Телефон",
+    "school": "Автошкола",
+    "defaultTransmission": "Трансмиссия по умолчанию",
+    "cancelRules": "Правила отмены",
+    "cancelDescription": "Отмена возможна ≥24ч",
+    "saved": "Сохранено"
+  },
+  "notifications": {
+    "bookingConfirmed": "Подтверждена запись",
+    "bookingCancelled": "Отменена запись",
+    "bookingRequested": "Заявка отправлена",
+    "minutesAgo": "{minutes} мин назад"
+  },
+  "errors": {
+    "action": "Не удалось выполнить действие. Попробуйте ещё раз",
+    "cancelBlocked": "Отменить нельзя менее чем за 24 часа до начала"
+  },
+  "status": {
+    "pending": "Ожидает",
+    "approved": "Подтверждено",
+    "cancelled": "Отменено"
+  },
+  "instructor": {
+    "nav": {
+      "today": "Сегодня",
+      "schedule": "Расписание",
+      "requests": "Заявки",
+      "sessions": "Сессии",
+      "availability": "Доступность",
+      "profile": "Профиль"
+    },
+    "header": {
+      "today": "Сегодня",
+      "schedule": "Расписание",
+      "requests": "Заявки",
+      "sessions": "История",
+      "availability": "Доступность",
+      "pricing": "Цены",
+      "profile": "Профиль"
+    },
+    "today": {
+      "pendingRequests": "Заявки ждут ответа",
+      "todayBookings": "Записей сегодня",
+      "freeSlots": "Окна без записей",
+      "cancelledToday": "Отменено сегодня",
+      "markAsDone": "Проведено",
+      "view": "Открыть",
+      "reschedule": "Перенести",
+      "cancel": "Отменить",
+      "accept": "Принять",
+      "reject": "Отклонить",
+      "proposeTime": "Предложить время",
+      "emptyState": "На сегодня пока ничего. Включите окна доступности или перейдите в «Заявки».",
+      "errorState": "Не удалось загрузить данные"
+    },
+    "schedule": {
+      "week": "Неделя",
+      "month": "Месяц",
+      "filters": {
+        "location": "Локация",
+        "gearbox": "Коробка",
+        "status": "Статус",
+        "allStatuses": "Все",
+        "confirmedOnly": "Только подтвержденные"
+      },
+      "blockVacation": "Заблокировать отпуск",
+      "recurringWindow": "Повторяющееся окно",
+      "conflictError": "Конфликт расписания, выберите другое время",
+      "pastTimeError": "Нельзя выбрать время в прошлом",
+      "blockPreview": "Предпросмотр блокировки"
+    },
+    "requests": {
+      "filters": {
+        "date": "Дата",
+        "status": "Статус",
+        "type": "Тип",
+        "location": "Локация",
+        "all": "Все",
+        "new": "Новые",
+        "pending": "Ожидают ответа",
+        "single": "Разовые",
+        "package": "Пакеты"
+      },
+      "table": {
+        "date": "Дата/время",
+        "student": "Курсант",
+        "type": "Тип",
+        "location": "Локация",
+        "deadline": "Дедлайн ответа",
+        "actions": "Действия"
+      },
+      "actions": {
+        "bulkApprove": "Принять серию",
+        "bulkReject": "Отклонить все",
+        "selectAll": "Выбрать все",
+        "proposeAlternative": "Предложить другой слот",
+        "reasonRequired": "Укажите причину"
+      },
+      "bulkApprove": {
+        "title": "Принять серию занятий",
+        "description": "Выберите даты, которые хотите подтвердить",
+        "selectAll": "Выбрать все",
+        "selected": "Выбрано {count} из {total} занятий"
+      }
+    },
+    "sessions": {
+      "tabs": {
+        "upcoming": "Предстоящие",
+        "completed": "Проведённые"
+      },
+      "status": {
+        "done": "Проведено",
+        "no_show": "Неявка",
+        "late_cancel": "Поздняя отмена"
+      },
+      "addComment": "Комментарий",
+      "weekly": "За неделю",
+      "monthly": "За месяц",
+      "stats": {
+        "completed": "Проведено",
+        "no_show": "Неявка",
+        "late_cancel": "Поздних отмен"
+      }
+    },
+    "availability": {
+      "recurring": "Повторяемая доступность",
+      "exceptions": "Исключения",
+      "manual": "Ручные блокировки",
+      "preview": "Предпросмотр",
+      "rule": {
+        "days": "Дни недели",
+        "timeFrom": "Время начала",
+        "timeTo": "Время окончания",
+        "dateRange": "Диапазон дат",
+        "location": "Локация",
+        "weekdays": {
+          "monday": "Пн",
+          "tuesday": "Вт",
+          "wednesday": "Ср",
+          "thursday": "Чт",
+          "friday": "Пт",
+          "saturday": "Сб",
+          "sunday": "Вс"
+        },
+        "add": "Добавить правило",
+        "remove": "Удалить"
+      },
+      "exception": {
+        "dateFrom": "Дата начала",
+        "dateTo": "Дата окончания",
+        "reason": "Причина",
+        "add": "Добавить исключение",
+        "remove": "Удалить"
+      }
+    },
+    "pricing": {
+      "automaticTransmission": "АКПП цена",
+      "manualTransmission": "МКПП цена",
+      "perLocation": "По локациям",
+      "location": "Локация",
+      "validation": {
+        "min": "Минимальная цена: {min} ₸",
+        "max": "Максимальная цена: {max} ₸",
+        "step": "Шаг цены: {step} ₸"
+      }
+    },
+    "profile": {
+      "personal": "Персональные данные",
+      "vehicle": "Автомобиль",
+      "locations": "Локации",
+      "notifications": "Уведомления",
+      "fields": {
+        "name": "Имя",
+        "surname": "Фамилия",
+        "phone": "Телефон",
+        "email": "Почта",
+        "make": "Марка",
+        "model": "Модель",
+        "year": "Год",
+        "plate": "Госномер",
+        "defaultGearbox": "Коробка по умолчанию",
+        "schools": "Автошколы"
+      },
+      "notificationChannels": {
+        "inApp": "В приложении",
+        "email": "Email",
+        "telegram": "Telegram",
+        "whatsapp": "WhatsApp"
+      }
+    },
+    "notifications": {
+      "newRequest": "Новая заявка",
+      "requestCancelled": "Заявка отменена",
+      "bookingConfirmed": "Запись подтверждена",
+      "bookingRescheduled": "Запись перенесена",
+      "bookingCancelled": "Запись отменена",
+      "upcomingReminder": "Скоро занятие",
+      "studentComment": "Комментарий курсанта",
+      "studentRating": "Оценка от курсанта"
+    },
+    "messages": {
+      "approve": "Запись подтверждена.",
+      "reject": "Заявка отклонена.",
+      "propose": "Альтернативные слоты отправлены курсанту.",
+      "move": "Запись перенесена.",
+      "block": "Период заблокирован.",
+      "done": "Занятие отмечено как проведённое.",
+      "no_show": "Отмечено как неявка.",
+      "late_cancel": "Поздняя отмена зафиксирована.",
+      "pricing_saved": "Цены сохранены.",
+      "session_expired": "Сессия истекла. Войдите снова.",
+      "past_time_error": "Нельзя создавать или перенести слоты в прошлом",
+      "cancel_blocked": "Отменить нельзя менее чем за 24 часа до начала"
+    }
+  }
+}

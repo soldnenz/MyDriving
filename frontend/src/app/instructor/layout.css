@@ -1,0 +1,257 @@
+:root {
+  /* Цветовая схема проекта */
+  --color-primary-50: #f0f7ff;
+  --color-primary-100: #e0effe;
+  --color-primary-200: #bae0fd;
+  --color-primary-300: #7cc5fb;
+  --color-primary-400: #36a6f6;
+  --color-primary-500: #0d8df2;
+  --color-primary-600: #0270d7;
+  --color-primary-700: #0258ab;
+  --color-primary-800: #064b8d;
+  --color-primary-900: #0a3e74;
+  --color-primary-950: #072a4f;
+  
+  --color-accent-blue: #0270d7;
+  --color-accent-green: #10b981;
+  --color-accent-red: #ef4444;
+  --color-accent-yellow: #f59e0b;
+  
+  /* Дополнительные акцентные цвета */
+  --color-purple: #8b5cf6;
+  --color-pink: #ec4899;
+  --color-orange: #f97316;
+  --color-teal: #14b8a6;
+  
+  /* Размеры хедера */
+  --header-height: 88px;
+  --header-height-compact: 64px;
+  --header-radius: 28px;
+  --header-radius-compact: 20px;
+  --header-bg: rgba(255, 255, 255, 0.95);
+  --shadow-header: 0 4px 20px rgba(0, 0, 0, 0.08);
+  
+  /* Размеры нижней навигации */
+  --bottom-nav-height: 64px;
+  
+  /* Отступы для контента */
+  --pt-header: calc(var(--header-height) - 16px);
+  --pb-bottom-nav: calc(var(--bottom-nav-height) + 16px);
+}
+
+/* Градиенты */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, var(--color-primary-500), var(--color-primary-600));
+}
+
+.bg-gradient-blue {
+  background: linear-gradient(135deg, var(--color-accent-blue), #0258ab);
+}
+
+.bg-gradient-green {
+  background: linear-gradient(135deg, #15b883, #0d9b6c);
+}
+
+.bg-gradient-purple {
+  background: linear-gradient(135deg, var(--color-purple), #7c3aed);
+}
+
+.bg-gradient-orange {
+  background: linear-gradient(135deg, var(--color-orange), #ea580c);
+}
+
+/* Стили для хедера */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(12px);
+  border-bottom-left-radius: var(--header-radius);
+  border-bottom-right-radius: var(--header-radius);
+  box-shadow: var(--shadow-header);
+  transition: height 0.2s ease, border-radius 0.2s ease, background-color 0.2s ease;
+  background: var(--header-bg);
+  height: var(--header-height);
+}
+
+.header.is-compact {
+  height: var(--header-height-compact);
+  border-bottom-left-radius: var(--header-radius-compact);
+  border-bottom-right-radius: var(--header-radius-compact);
+}
+
+/* Отступы для контента */
+.pt-header {
+  padding-top: var(--pt-header);
+}
+
+.pb-bottom-nav {
+  padding-bottom: var(--pb-bottom-nav);
+}
+
+/* Нижняя навигация */
+.bottom-nav {
+  position: fixed;
+  bottom: 16px;
+  left: 24px;
+  right: 24px;
+  height: var(--bottom-nav-height);
+  background-color: white;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  z-index: 40;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Стили для статусов */
+.status-pending {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: var(--color-accent-yellow);
+}
+
+.status-approved {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: var(--color-accent-green);
+}
+
+.status-cancelled {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: var(--color-accent-red);
+}
+
+/* Специфичные для инструктора статусы */
+.status-requested {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: var(--color-accent-yellow);
+}
+
+.status-done {
+  background-color: rgba(2, 112, 215, 0.1);
+  color: var(--color-accent-blue);
+}
+
+.status-no-show {
+  background-color: rgba(139, 92, 246, 0.1);
+  color: var(--color-purple);
+}
+
+.status-late-cancel {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: var(--color-accent-red);
+}
+
+.status-blocked {
+  background-color: rgba(75, 85, 99, 0.1);
+  color: #4b5563;
+}
+
+/* KPI плитки */
+.kpi-tile {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.kpi-tile:hover {
+  transform: translateY(-2px);
+}
+
+/* Календарь инструктора */
+.instructor-calendar-grid {
+  display: grid;
+  grid-template-rows: auto;
+  gap: 4px;
+  overflow: auto;
+  height: calc(100vh - 230px);
+  min-height: 400px;
+}
+
+.instructor-time-column {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.instructor-time-slot {
+  height: 80px;
+  border-radius: 8px;
+  border: 1px solid var(--color-primary-100);
+  position: relative;
+}
+
+/* Слот карточка */
+.booking-slot {
+  border-radius: 8px;
+  border-left: 3px solid;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.booking-slot.requested {
+  border-left-color: var(--color-accent-yellow);
+}
+
+.booking-slot.approved {
+  border-left-color: var(--color-accent-green);
+}
+
+.booking-slot.done {
+  border-left-color: var(--color-accent-blue);
+}
+
+.booking-slot.cancelled {
+  border-left-color: var(--color-accent-red);
+}
+
+.booking-slot.blocked {
+  border-left-color: #4b5563;
+  background-color: rgba(75, 85, 99, 0.05);
+}
+
+/* Анимации для drag & drop */
+.dragging {
+  opacity: 0.7;
+  transform: scale(1.02);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.drop-preview {
+  background-color: rgba(2, 112, 215, 0.1);
+  border: 2px dashed var(--color-primary-400);
+}
+
+/* Анимации */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.6) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite linear;
+}
+
+/* Микровзаимодействия */
+.active-scale {
+  transition: transform 0.15s ease;
+}
+
+.active-scale:active {
+  transform: scale(0.98);
+}
+
+/* Адаптивные стили */

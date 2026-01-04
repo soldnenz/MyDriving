@@ -1,0 +1,285 @@
+{
+  "common": {
+    "back": "Артқа",
+    "next": "Келесі",
+    "cancel": "Болдырмау",
+    "confirm": "Растау",
+    "save": "Сақтау",
+    "logout": "Шығу",
+    "loading": "Жүктелуде...",
+    "error": "Қате",
+    "success": "Сәтті",
+    "retry": "Қайталау",
+    "select": "Таңдау",
+    "optional": "міндетті емес",
+    "from": "бастап",
+    "to": "дейін",
+    "applyFilters": "Сүзгілерді қолдану",
+    "clearFilters": "Сүзгілерді тазалау",
+    "filters": "Сүзгілер",
+    "noPhone": "Телефон жоқ",
+    "today": "Бүгін",
+    "time": "Уақыт",
+    "gearbox": {
+      "automatic": "Автомат",
+      "manual": "Механика"
+    }
+  },
+  "header": {
+    "today": "Бүгін",
+    "schedule": "Кесте",
+    "requests": "Өтінімдер",
+    "sessions": "Тарих",
+    "availability": "Қолжетімділік",
+    "pricing": "Бағалар",
+    "profile": "Профиль",
+    "notifications": "Хабарландырулар",
+    "markAllAsRead": "Барлығын оқылған деп белгілеу",
+    "allNotifications": "Барлық хабарландырулар",
+    "language": "Тіл"
+  },
+  "nav": {
+    "today": "Бүгін",
+    "schedule": "Кесте",
+    "requests": "Өтінімдер",
+    "sessions": "Сабақтар",
+    "availability": "Қолжетімділік",
+    "profile": "Профиль"
+  },
+  "today": {
+    "pendingRequests": "Жауап күтетін өтінімдер",
+    "todayBookings": "Бүгінгі жазбалар",
+    "freeSlots": "Бос ұяшықтар",
+    "cancelledToday": "Бүгін болдырылмады",
+    "markAsDone": "Өткізілді",
+    "view": "Ашу",
+    "reschedule": "Ауыстыру",
+    "cancel": "Болдырмау",
+    "accept": "Қабылдау",
+    "reject": "Қабылдамау",
+    "proposeTime": "Уақыт ұсыну",
+    "emptyState": "Бүгінге әлі ештеңе жоқ. Қолжетімділік терезелерін қосыңыз немесе «Өтінімдер» бөліміне өтіңіз.",
+    "errorState": "Деректерді жүктеу мүмкін болмады"
+  },
+  "schedule": {
+    "title": "Кесте",
+    "view": "Көрініс",
+    "week": "Апта",
+    "month": "Ай",
+    "addSlot": "Ұяшық қосу",
+    "blockTime": "Уақытты бұғаттау",
+    "conflictError": "Уақыт конфликті. Басқа уақытты таңдаңыз.",
+    "emptyState": "Таңдалған кезеңде жазбалар жоқ",
+    "recurringWindow": "Қайталанатын терезе",
+    "blockVacation": "Демалысты бұғаттау",
+    "filters": {
+      "location": "Орын",
+      "gearbox": "Коробка беру",
+      "status": "Мәртебе",
+      "allStatuses": "Барлық мәртебелер",
+      "confirmedOnly": "Тек расталғандар"
+    }
+  },
+  "requests": {
+    "title": "Өтінімдер",
+    "table": {
+      "date": "Күні",
+      "student": "Студент",
+      "type": "Түрі",
+      "location": "Орын",
+      "deadline": "Жауап мерзімі",
+      "actions": "Әрекеттер"
+    },
+    "filters": {
+      "status": "Мәртебе",
+      "type": "Түрі",
+      "location": "Орын",
+      "date": "Күні",
+      "all": "Барлығы",
+      "new": "Жаңа",
+      "pending": "Күтуде",
+      "single": "Бір реттік",
+      "package": "Пакет"
+    },
+    "actions": {
+      "selectAll": "Барлығын таңдау",
+      "selected": "{{count}} таңдалды",
+      "bulkApprove": "Жаппай мақұлдау",
+      "bulkReject": "Жаппай қабылдамау",
+      "reasonRequired": "Себеп міндетті"
+    },
+    "cancelReason": {
+      "title": "Болдыру себебін көрсетіңіз",
+      "placeholder": "Болдыру себебін көрсетіңіз...",
+      "comment": "Пікір",
+      "reasons": {
+        "busy": "Мен осы уақытта бос емеспін",
+        "studentRequest": "Оқушының сұрауы бойынша",
+        "other": "Басқа себеп"
+      }
+    },
+    "emptyState": "Таңдалған сүзгілер бойынша өтінімдер жоқ"
+  },
+  "sessions": {
+    "title": "Сабақтар тарихы",
+    "status": {
+      "done": "Өткізілді",
+      "no_show": "Келмеді",
+      "cancelled": "Болдырылмады"
+    },
+    "addComment": "Пікір қосу",
+    "addCommentPlaceholder": "Сабаққа пікір...",
+    "emptyState": "Өткізілген сабақтар жоқ",
+    "tabs": {
+      "upcoming": "Алдағы",
+      "completed": "Аяқталған"
+    },
+    "stats": {
+      "completed": "Өткізілді",
+      "no_show": "Келмеді",
+      "late_cancel": "Кеш болдырмау"
+    },
+    "emptyState": {
+      "upcoming": "Алдағы сабақтар жоқ",
+      "completed": "Өткізілген сабақтар жоқ"
+    },
+    "commentPlaceholder": "Пікір енгізіңіз...",
+    "editComment": "Пікірді өңдеу"
+  },
+      "availability": {
+        "title": "Қолжетімділік",
+        "description": "Уақытты ыңғайлы басқару үшін кестені және ерекшеліктерді орнатыңыз",
+        "stats": {
+          "activeRules": "Белсенді ережелер",
+          "exceptions": "Ерекшеліктер",
+          "locations": "Орындар"
+        },
+        "rules": "Ережелер",
+        "exceptions": "Ерекшеліктер",
+        "addRule": "Ереже қосу",
+        "addException": "Ерекшелік қосу",
+        "emptyState": "Қолжетімділік ережелері орнатылмаған",
+        "emptyRules": "Орнатылған ережелер жоқ",
+        "emptyRulesDescription": "Студенттер сізге жазыла алуы үшін қолжетімділік ережесін жасаңыз",
+        "createFirstRule": "Бірінші ережені жасау",
+        "emptyExceptions": "Ерекшеліктер жоқ",
+        "emptyExceptionsDescription": "Сіз қолжетімсіз кезеңдер үшін ерекшеліктерді қосыңыз",
+        "recurring": "Қайталанатын",
+        "rule": {
+          "title": "Ереже #{{index}}",
+          "daysInWeek": "{{count}} күн аптасына • {{timeFrom}} - {{timeTo}}",
+          "days": "Күндер",
+          "weekdays": {
+            "monday": "Дүйсенбі",
+            "tuesday": "Сейсенбі",
+            "wednesday": "Сәрсенбі",
+            "thursday": "Бейсенбі",
+            "friday": "Жұма",
+            "saturday": "Сенбі",
+            "sunday": "Жексенбі"
+          },
+          "weekdaysShort": {
+            "mon": "Дс",
+            "tue": "Сс",
+            "wed": "Ср",
+            "thu": "Бс",
+            "fri": "Жм",
+            "sat": "Сб",
+            "sun": "Жс"
+          },
+          "timeFrom": "Уақыт бастап",
+          "timeTo": "Уақыт дейін",
+          "timeRange": "Жұмыс уақыты",
+          "from": "Бастап",
+          "to": "Дейін",
+          "dateRange": "Кезең",
+          "location": "Орын",
+          "selectLocation": "Орынды таңдаңыз",
+          "remove": "Жою",
+          "add": "Қосу",
+          "save": "Ережелерді сақтау",
+          "saving": "Сақталуда..."
+        },
+        "exception": {
+          "title": "Ерекшелік #{{index}}",
+          "unavailablePeriod": "Қолжетімсіз кезең",
+          "fromDate": "Басталу күнінен",
+          "toDate": "Аяқталу күніне дейін",
+          "reason": "Себеп",
+          "reasonPlaceholder": "Демалыс, мереке, ауру...",
+          "dateFrom": "Басталу күні",
+          "dateTo": "Аяқталу күні",
+          "remove": "Жою",
+          "add": "Қосу",
+          "save": "Ерекшеліктерді сақтау",
+          "saving": "Сақталуда..."
+        }
+      },
+  "pricing": {
+    "title": "Бағалар",
+    "default": "Әдепкі",
+    "perLocation": "Орын бойынша",
+    "save": "Бағаларды сақтау",
+    "emptyState": "Бағалар орнатылмаған"
+  },
+  "profile": {
+    "title": "Профиль",
+    "personalInfo": "Жеке ақпарат",
+    "vehicle": "Автокөлік",
+    "locations": "Жұмыс орындары",
+    "notifications": "Хабарландырулар",
+    "logoutButton": "Шығу",
+    "personal": "Жеке деректер",
+    "fields": {
+      "name": "Аты",
+      "surname": "Тегі",
+      "phone": "Телефон",
+      "email": "Email",
+      "make": "Марка",
+      "model": "Модель",
+      "year": "Жыл",
+      "plate": "Нөмір",
+      "defaultGearbox": "Әдепкі коробка"
+    },
+    "phoneChangeNote": "Нөмірді өзгерту үшін әкімшіге хабарласыңыз",
+    "notificationChannels": {
+      "inApp": "Қосымшада",
+      "email": "Email",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "status": {
+    "requested": "Өтінім",
+    "approved": "Расталды",
+    "done": "Өткізілді",
+    "cancelled": "Болдырылмады",
+    "no_show": "Келмеді",
+    "late_cancel": "Кеш болдырмау"
+  },
+  "messages": {
+    "approve": "Жазба расталды.",
+    "reject": "Өтінім қабылданбады.",
+    "propose": "Балама ұяшықтар оқушыға жіберілді.",
+    "move": "Жазба ауыстырылды.",
+    "block": "Кезең бұғатталды.",
+    "done": "Сабақ өткізілді деп белгіленді.",
+    "no_show": "Келмеді деп белгіленді.",
+    "late_cancel": "Кеш болдырылмады деп тіркелді.",
+    "pricing_saved": "Бағалар сақталды.",
+    "session_expired": "Сессия мерзімі аяқталды. Қайта кіріңіз.",
+    "past_time_error": "Өткен уақытқа ұяшықтар жасауға немесе ауыстыруға болмайды",
+    "cancel_blocked": "Сабақ басталғанға дейін 24 сағаттан аз уақыт қалғанда болдырмау мүмкін емес",
+    "reasonInstructorBusy": "Нұсқаушы бос емес",
+    "reasonStudentRequest": "Студенттің сұрауы бойынша",
+    "reasonOther": "Басқа",
+    "commentSaved": "Пікір сақталды"
+  },
+  "notifications": {
+    "newRequest": "{{student}} кісінен жаңа өтінім",
+    "bookingConfirmed": "{{student}} кісімен жазба расталды",
+    "requestCancelled": "{{student}} кісінің өтінімі болдырылды",
+    "upcomingReminder": "{{time}} кейін {{student}} кісімен сабақ",
+    "empty": "Хабарландырулар жоқ"
+  }
+}

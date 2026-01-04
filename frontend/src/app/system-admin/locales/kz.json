@@ -1,0 +1,206 @@
+{
+  "header": {
+    "dashboard": "Басқару панелі",
+    "schools": "Автомектептер",
+    "cities": "Қалалар",
+    "locations": "Автодромдар",
+    "applications": "Өтінімдер",
+    "admins": "Жүйелік әкімшілер",
+    "profile": "Профиль"
+  },
+  "dashboard": {
+    "title": "Басқару панелі",
+    "stats": {
+      "schools": "Автомектептер",
+      "instructors": "Нұсқаушылар",
+      "managers": "Менеджерлер",
+      "students": "Курсанттар",
+      "cities": "Қалалар",
+      "locations": "Автодромдар"
+    },
+    "errorLoadingStats": "Статистиканы жүктеу мүмкін болмады"
+  },
+  "schools": {
+    "title": "Автомектептер",
+    "create": "Автомектеп құру",
+    "table": {
+      "name": "Атауы",
+      "bin": "БСН",
+      "phone": "Телефон",
+      "status": "Мәртебе",
+      "createdAt": "Құрылған күні",
+      "actions": "Әрекеттер"
+    },
+    "status": {
+      "active": "Белсенді",
+      "inactive": "Белсенді емес"
+    },
+    "createModal": {
+      "title": "Автомектеп құру",
+      "fields": {
+        "name": "Автомектеп атауы",
+        "namePlaceholder": "Атауын енгізіңіз",
+        "bin": "БСН (міндетті емес)",
+        "binPlaceholder": "12 сан",
+        "phone": "Автомектеп телефоны",
+        "phonePlaceholder": "+7XXXXXXXXXX немесе 8XXXXXXXXXX",
+        "adminIin": "Әкімшінің ЖСН",
+        "adminIinPlaceholder": "12 сан",
+        "adminPhone": "Әкімшінің телефоны",
+        "adminPhonePlaceholder": "+7XXXXXXXXXX немесе 8XXXXXXXXXX",
+        "cities": "Жұмыс қалалары",
+        "citiesPlaceholder": "Қалаларды таңдаңыз"
+      },
+      "buttons": {
+        "create": "Құру",
+        "cancel": "Бас тарту"
+      },
+      "success": "Автомектеп сәтті құрылды",
+      "error": "Автомектеп құру кезінде қате"
+    }
+  },
+  "cities": {
+    "title": "Қалалар",
+    "create": "Қала құру",
+    "table": {
+      "nameRu": "Атауы (RU)",
+      "nameEn": "Атауы (EN)",
+      "timezone": "Уақыт белдеуі",
+      "createdAt": "Құрылған күні",
+      "actions": "Әрекеттер"
+    },
+    "createModal": {
+      "title": "Қала құру",
+      "fields": {
+        "nameRu": "Орыс тіліндегі атауы",
+        "nameRuPlaceholder": "Атауын енгізіңіз",
+        "nameEn": "Ағылшын тіліндегі атауы",
+        "nameEnPlaceholder": "Enter name",
+        "nameKz": "Қазақ тіліндегі атауы",
+        "nameKzPlaceholder": "Атауын енгізіңіз",
+        "timezone": "Уақыт белдеуі",
+        "timezonePlaceholder": "Asia/Almaty"
+      },
+      "buttons": {
+        "create": "Құру",
+        "cancel": "Бас тарту"
+      },
+      "success": "Қала сәтті құрылды",
+      "error": "Қала құру кезінде қате"
+    }
+  },
+  "locations": {
+    "title": "Автодромдар",
+    "create": "Автодром құру",
+    "table": {
+      "name": "Атауы",
+      "address": "Мекенжайы",
+      "city": "Қала",
+      "createdAt": "Құрылған күні",
+      "actions": "Әрекеттер"
+    },
+    "createModal": {
+      "title": "Автодром құру",
+      "fields": {
+        "name": "Автодром атауы",
+        "namePlaceholder": "Атауын енгізіңіз",
+        "address": "Мекенжайы",
+        "addressPlaceholder": "Мекенжайын енгізіңіз",
+        "city": "Қала (міндетті емес)",
+        "cityPlaceholder": "Қаланы таңдаңыз"
+      },
+      "buttons": {
+        "create": "Құру",
+        "cancel": "Бас тарту"
+      },
+      "success": "Автодром сәтті құрылды",
+      "error": "Автодром құру кезінде қате"
+    }
+  },
+  "applications": {
+    "title": "Автомектеп өтінімдері",
+    "table": {
+      "schoolName": "Мектеп атауы",
+      "bin": "БСН",
+      "phone": "Телефон",
+      "contactPerson": "Байланыс тұлғасы",
+      "status": "Мәртебе",
+      "createdAt": "Құрылған күні",
+      "processedAt": "Өңделген күні",
+      "actions": "Әрекеттер"
+    },
+    "status": {
+      "pending": "Күтуде",
+      "approved": "Мақұлданды",
+      "rejected": "Қабылданбады"
+    },
+    "processModal": {
+      "title": "Өтінімді өңдеу",
+      "fields": {
+        "status": "Мәртебе",
+        "notes": "Жазбалар (міндетті емес)",
+        "notesPlaceholder": "Жазбаларды енгізіңіз"
+      },
+      "buttons": {
+        "approve": "Мақұлдау",
+        "reject": "Қабылдамау",
+        "cancel": "Бас тарту"
+      },
+      "success": "Өтінім сәтті өңделді",
+      "error": "Өтінімді өңдеу кезінде қате"
+    },
+    "empty": "Өтінімдер жоқ"
+  },
+  "admins": {
+    "title": "Жүйелік әкімшілер",
+    "create": "Жүйелік әкімші құру",
+    "table": {
+      "name": "Аты-жөні",
+      "phone": "Телефон",
+      "email": "Email",
+      "iin": "ЖСН",
+      "createdAt": "Құрылған күні",
+      "actions": "Әрекеттер"
+    },
+    "createModal": {
+      "title": "Жүйелік әкімші құру",
+      "fields": {
+        "firstName": "Аты",
+        "firstNamePlaceholder": "Атын енгізіңіз",
+        "lastName": "Тегі",
+        "lastNamePlaceholder": "Тегін енгізіңіз",
+        "middleName": "Әкесінің аты",
+        "middleNamePlaceholder": "Әкесінің атын енгізіңіз (міндетті емес)",
+        "phone": "Телефон",
+        "phonePlaceholder": "+7 (XXX) XXX-XX-XX",
+        "email": "Email",
+        "emailPlaceholder": "email@example.com",
+        "iin": "ЖСН",
+        "iinPlaceholder": "12 сан",
+        "password": "Құпия сөз",
+        "passwordPlaceholder": "Кемінде 6 таңба"
+      },
+      "buttons": {
+        "create": "Құру",
+        "cancel": "Бас тарту"
+      },
+      "success": "Жүйелік әкімші сәтті құрылды",
+      "error": "Жүйелік әкімші құру кезінде қате"
+    }
+  },
+  "common": {
+    "loading": "Жүктелуде...",
+    "error": "Қате",
+    "success": "Сәтті",
+    "cancel": "Бас тарту",
+    "save": "Сақтау",
+    "delete": "Жою",
+    "edit": "Өңдеу",
+    "view": "Қарау",
+    "search": "Іздеу",
+    "noData": "Деректер жоқ",
+    "actions": "Әрекеттер",
+    "language": "Тіл"
+  }
+}
+

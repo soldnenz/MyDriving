@@ -1,0 +1,51 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: mydriving-postgres
+    restart: unless-stopped
+    environment:
+      # Основной пользователь и пароль
+      POSTGRES_USER: mydriving
+      POSTGRES_PASSWORD: sam_reshu
+      POSTGRES_DB: mydriving
+      # Локаль и кодировка
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=ru_RU.UTF-8"
+      # Включаем логирование
+      POSTGRES_LOG_STATEMENT: all
+      POSTGRES_LOG_DURATION: "true"
+    ports:
+      - "5432:5432"
+    volumes:
+      # Данные в папке postgres/data
+      - ./data:/var/lib/postgresql/data
+      # Инициализационные скрипты (если нужны)
+      - ./init:/docker-entrypoint-initdb.d
+      # Логи (PostgreSQL пишет в stdout/stderr, логируются через docker logs)
+    networks:
+      - mydriving-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mydriving -d mydriving"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    command:
+      - "postgres"
+      - "-c"
+      - "log_statement=all"
+      - "-c"
+      - "log_duration=on"
+      - "-c"
+      - "log_connections=on"
+      - "-c"
+      - "log_disconnections=on"
+      - "-c"
+      - "shared_buffers=256MB"
+      - "-c"
+      - "max_connections=100"
+      - "-c"
+      - "log_line_prefix=%t [%p]: [%l-1] user=%u,db=%d,app=%a,client=%h "
+
+networks:
+  mydriving-network:
+    driver: bridge
+

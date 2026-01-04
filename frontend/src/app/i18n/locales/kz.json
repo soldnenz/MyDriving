@@ -1,0 +1,357 @@
+{
+  "app": {
+    "title": "My Driving",
+    "subtitle": "Жаңа ұрпақ автошколасы"
+  },
+  "navigation": {
+    "home": "Басты",
+    "booking": "Жазылу",
+    "instructors": "Нұсқаушылар",
+    "about": "Біз туралы",
+    "contact": "Байланыс"
+  },
+  "auth": {
+    "login": {
+      "tab": "Кіру"
+    }
+  },
+  "hero": {
+    "badge": "1000+ қанағаттанған оқушы",
+    "title": "Ең жақсы нұсқаушылармен жүруді үйрен",
+    "subtitle": "Жүріс үйретуде заманауи тәсіл",
+    "description": "Жеке сабақтар, икемді кесте және кәсіби нұсқаушылар. Жүріс құқығын тез және қауіпсіз алыңыз.",
+    "features": {
+      "easy": "Қарапайым үйрену",
+      "flexible": "Икемді кесте",
+      "reliable": "Сенімді нұсқаушылар",
+      "convenient": "Ыңғайлы орындар"
+    },
+    "cta": "Үйренуді бастау",
+    "viewSchedule": "Кестені қарау",
+    "testimonial": {
+      "quote": "Керемет автошкола! Нұсқаушы өте шыдамды және бәрін түсінікті түсіндіреді.",
+      "author": "Айгүл К., 2023 жылғы түлек"
+    }
+  },
+  "features": {
+    "title": "Неге бізді таңдайды",
+    "stats": {
+      "bookings": "айына жазба",
+      "clients": "қанағаттанған клиент"
+    },
+    "items": {
+      "booking": {
+        "title": "Қарапайым жазылу",
+        "description": "Ыңғайлы уақытта онлайн сабаққа жазылыңыз"
+      }
+    }
+  },
+  "common": {
+    "back": "Артқа",
+    "next": "Келесі",
+    "cancel": "Болдырмау",
+    "confirm": "Растау",
+    "save": "Сақтау",
+    "logout": "Шығу",
+    "loading": "Жүктелуде...",
+    "error": "Қате",
+    "success": "Сәтті",
+    "retry": "Қайталау"
+  },
+  "header": {
+    "myPractice": "Менің тәжірибем",
+    "book": "Жазылу",
+    "history": "Тарих",
+    "profile": "Профиль",
+    "notifications": "Хабарландырулар",
+    "markAllAsRead": "Барлығын оқылған деп белгілеу",
+    "allNotifications": "Барлық хабарландырулар"
+  },
+  "home": {
+    "progress": {
+      "package": "Пакет",
+      "until": "дейін",
+      "remaining": "қалды"
+    },
+    "upcoming": {
+      "at": "сағат",
+      "address": "Мекенжай",
+      "reschedule": "Ауыстыру",
+      "cancel": "Болдырмау",
+      "cancelPolicy": "Сабақ басталғанға ≥24 сағат қалғанда болдырмау мүмкін",
+      "price": "₸",
+      "includedInPackage": "пакетке кіреді"
+    },
+    "bookCta": "Жазылу",
+    "emptyState": "Сізде жоспарланған сабақтар жоқ",
+    "error": "Жүктеу сәтсіз аяқталды. Қайталау"
+  },
+  "booking": {
+    "step": "Қадам",
+    "of": "/",
+    "transmission": {
+      "title": "Трансмиссия",
+      "automatic": "АКПП",
+      "manual": "МКПП"
+    },
+    "school": {
+      "title": "Автомектеп",
+      "noSchool": "Мектепсіз (тек бір реттік)",
+      "placeholder": "Автомектепті таңдаңыз"
+    },
+    "packages": {
+      "title": "Пакеттер",
+      "lessons": "сабақ",
+      "days": "күн",
+      "select": "Таңдау",
+      "or": "немесе",
+      "singleTitle": "Бір реттік сабақ",
+      "priceRange": "{min} - {max} ₸ аралығында",
+      "priceTip": "Нақты баға нұсқаушыны таңдау кезеңінде көрсетіледі",
+      "noPackages": "Таңдалған мектепте таңдалған сүзгі бойынша пакеттер жоқ"
+    },
+    "calendar": {
+      "filters": {
+        "morning": "Таң",
+        "day": "Күндіз",
+        "evening": "Кеш",
+        "onlyAvailable": "Тек бос уақыт"
+      },
+      "price": "{price} ₸ / сабақ",
+      "includedInPackage": "Пакетке кіреді"
+    },
+    "confirmation": {
+      "title": "Жазбаны растау",
+      "deduction": "1 сабақ шегеріледі",
+      "success": "Өтінім жіберілді. Күй: растауды күтуде",
+      "slotTaken": "Бұл уақыт жаңа ғана алынып қойылды. Басқа уақыт таңдаңыз",
+      "connectionProblem": "Байланыс мәселесі. Күйді тексеруде..."
+    }
+  },
+  "history": {
+    "tabs": {
+      "upcoming": "Алдағы",
+      "past": "Өткен"
+    },
+    "rate": "Бағалау",
+    "package": "Пакет"
+  },
+  "profile": {
+    "personalInfo": "Жеке ақпарат",
+    "fullName": "Аты-жөні",
+    "phone": "Телефон",
+    "school": "Автомектеп",
+    "defaultTransmission": "Әдепкі трансмиссия",
+    "cancelRules": "Болдырмау ережелері",
+    "cancelDescription": "Сабақ басталғанға ≥24 сағат қалғанда болдырмау мүмкін",
+    "saved": "Сақталды"
+  },
+  "notifications": {
+    "bookingConfirmed": "Жазба расталды",
+    "bookingCancelled": "Жазба болдырылмады",
+    "bookingRequested": "Өтінім жіберілді",
+    "minutesAgo": "{minutes} мин бұрын"
+  },
+  "errors": {
+    "action": "Әрекетті орындау мүмкін болмады. Қайталап көріңіз",
+    "cancelBlocked": "Сабақ басталғанға дейін 24 сағаттан аз уақыт қалғанда болдырмау мүмкін емес"
+  },
+  "status": {
+    "pending": "Күтуде",
+    "approved": "Расталды",
+    "cancelled": "Болдырылмады"
+  },
+  "instructor": {
+    "nav": {
+      "today": "Бүгін",
+      "schedule": "Кесте",
+      "requests": "Өтінімдер",
+      "sessions": "Сабақтар",
+      "availability": "Қолжетімділік",
+      "profile": "Профиль"
+    },
+    "header": {
+      "today": "Бүгін",
+      "schedule": "Кесте",
+      "requests": "Өтінімдер",
+      "sessions": "Тарих",
+      "availability": "Қолжетімділік",
+      "pricing": "Бағалар",
+      "profile": "Профиль"
+    },
+    "today": {
+      "pendingRequests": "Жауап күтетін өтінімдер",
+      "todayBookings": "Бүгінгі жазбалар",
+      "freeSlots": "Бос ұяшықтар",
+      "cancelledToday": "Бүгін болдырылмады",
+      "markAsDone": "Өткізілді",
+      "view": "Ашу",
+      "reschedule": "Ауыстыру",
+      "cancel": "Болдырмау",
+      "accept": "Қабылдау",
+      "reject": "Қабылдамау",
+      "proposeTime": "Уақыт ұсыну",
+      "emptyState": "Бүгінге әлі ештеңе жоқ. Қолжетімділік терезелерін қосыңыз немесе «Өтінімдер» бөліміне өтіңіз.",
+      "errorState": "Деректерді жүктеу мүмкін болмады"
+    },
+    "schedule": {
+      "week": "Апта",
+      "month": "Ай",
+      "filters": {
+        "location": "Орын",
+        "gearbox": "Беріліс қорабы",
+        "status": "Күй",
+        "allStatuses": "Барлығы",
+        "confirmedOnly": "Тек расталғандар"
+      },
+      "blockVacation": "Демалысты бұғаттау",
+      "recurringWindow": "Қайталанатын терезе",
+      "conflictError": "Кесте қақтығысы, басқа уақытты таңдаңыз",
+      "pastTimeError": "Өткен уақытты таңдау мүмкін емес",
+      "blockPreview": "Бұғаттау алдын-ала көрінісі"
+    },
+    "requests": {
+      "filters": {
+        "date": "Күні",
+        "status": "Күй",
+        "type": "Түрі",
+        "location": "Орын",
+        "all": "Барлығы",
+        "new": "Жаңа",
+        "pending": "Жауап күтуде",
+        "single": "Бір реттік",
+        "package": "Пакеттер"
+      },
+      "table": {
+        "date": "Күні/уақыты",
+        "student": "Оқушы",
+        "type": "Түрі",
+        "location": "Орын",
+        "deadline": "Жауап мерзімі",
+        "actions": "Әрекеттер"
+      },
+      "actions": {
+        "bulkApprove": "Сериясын қабылдау",
+        "bulkReject": "Барлығын қабылдамау",
+        "selectAll": "Барлығын таңдау",
+        "proposeAlternative": "Басқа ұяшықты ұсыну",
+        "reasonRequired": "Себепті көрсетіңіз"
+      },
+      "bulkApprove": {
+        "title": "Сабақтар сериясын қабылдау",
+        "description": "Растағыңыз келетін күндерді таңдаңыз",
+        "selectAll": "Барлығын таңдау",
+        "selected": "{total} ішінен {count} таңдалды"
+      }
+    },
+    "sessions": {
+      "tabs": {
+        "upcoming": "Алдағы",
+        "completed": "Өткізілген"
+      },
+      "status": {
+        "done": "Өткізілді",
+        "no_show": "Келмеді",
+        "late_cancel": "Кеш болдырылмады"
+      },
+      "addComment": "Түсініктеме",
+      "weekly": "Апта бойынша",
+      "monthly": "Ай бойынша",
+      "stats": {
+        "completed": "Өткізілді",
+        "no_show": "Келмеді",
+        "late_cancel": "Кеш болдырылмады"
+      }
+    },
+    "availability": {
+      "recurring": "Қайталанатын қолжетімділік",
+      "exceptions": "Ерекшеліктер",
+      "manual": "Қолмен бұғаттау",
+      "preview": "Алдын-ала қарау",
+      "rule": {
+        "days": "Апта күндері",
+        "timeFrom": "Бастау уақыты",
+        "timeTo": "Аяқтау уақыты",
+        "dateRange": "Күндер ауқымы",
+        "location": "Орын",
+        "weekdays": {
+          "monday": "Дс",
+          "tuesday": "Сс",
+          "wednesday": "Ср",
+          "thursday": "Бс",
+          "friday": "Жм",
+          "saturday": "Сб",
+          "sunday": "Жк"
+        },
+        "add": "Ереже қосу",
+        "remove": "Жою"
+      },
+      "exception": {
+        "dateFrom": "Басталу күні",
+        "dateTo": "Аяқталу күні",
+        "reason": "Себебі",
+        "add": "Ерекшелік қосу",
+        "remove": "Жою"
+      }
+    },
+    "pricing": {
+      "automaticTransmission": "АКПП бағасы",
+      "manualTransmission": "МКПП бағасы",
+      "perLocation": "Орындар бойынша",
+      "location": "Орын",
+      "validation": {
+        "min": "Минималды баға: {min} ₸",
+        "max": "Максималды баға: {max} ₸",
+        "step": "Баға қадамы: {step} ₸"
+      }
+    },
+    "profile": {
+      "personal": "Жеке деректер",
+      "vehicle": "Автокөлік",
+      "locations": "Орындар",
+      "notifications": "Хабарландырулар",
+      "fields": {
+        "name": "Аты",
+        "surname": "Тегі",
+        "phone": "Телефон",
+        "email": "Пошта",
+        "make": "Марка",
+        "model": "Үлгі",
+        "year": "Жылы",
+        "plate": "Мемлекеттік нөмір",
+        "defaultGearbox": "Әдепкі беріліс қорабы",
+        "schools": "Автомектептер"
+      },
+      "notificationChannels": {
+        "inApp": "Қосымшада",
+        "email": "Email",
+        "telegram": "Telegram",
+        "whatsapp": "WhatsApp"
+      }
+    },
+    "notifications": {
+      "newRequest": "Жаңа өтінім",
+      "requestCancelled": "Өтінім болдырылмады",
+      "bookingConfirmed": "Жазба расталды",
+      "bookingRescheduled": "Жазба ауыстырылды",
+      "bookingCancelled": "Жазба болдырылмады",
+      "upcomingReminder": "Жақын арада сабақ",
+      "studentComment": "Оқушының пікірі",
+      "studentRating": "Оқушының бағасы"
+    },
+    "messages": {
+      "approve": "Жазба расталды.",
+      "reject": "Өтінім қабылданбады.",
+      "propose": "Балама ұяшықтар оқушыға жіберілді.",
+      "move": "Жазба ауыстырылды.",
+      "block": "Кезең бұғатталды.",
+      "done": "Сабақ өткізілді деп белгіленді.",
+      "no_show": "Келмеді деп белгіленді.",
+      "late_cancel": "Кеш болдырылмады деп тіркелді.",
+      "pricing_saved": "Бағалар сақталды.",
+      "session_expired": "Сессия мерзімі аяқталды. Қайта кіріңіз.",
+      "past_time_error": "Өткен уақытқа ұяшықтар жасауға немесе ауыстыруға болмайды",
+      "cancel_blocked": "Сабақ басталғанға дейін 24 сағаттан аз уақыт қалғанда болдырмау мүмкін емес"
+    }
+  }
+}

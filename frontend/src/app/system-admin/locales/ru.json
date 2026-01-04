@@ -1,0 +1,206 @@
+{
+  "header": {
+    "dashboard": "Панель управления",
+    "schools": "Автошколы",
+    "cities": "Города",
+    "locations": "Автодромы",
+    "applications": "Заявки",
+    "admins": "Системные админы",
+    "profile": "Профиль"
+  },
+  "dashboard": {
+    "title": "Панель управления",
+    "stats": {
+      "schools": "Автошкол",
+      "instructors": "Инструкторов",
+      "managers": "Менеджеров",
+      "students": "Курсантов",
+      "cities": "Городов",
+      "locations": "Автодромов"
+    },
+    "errorLoadingStats": "Не удалось загрузить статистику"
+  },
+  "schools": {
+    "title": "Автошколы",
+    "create": "Создать автошколу",
+    "table": {
+      "name": "Название",
+      "bin": "БИН",
+      "phone": "Телефон",
+      "status": "Статус",
+      "createdAt": "Дата создания",
+      "actions": "Действия"
+    },
+    "status": {
+      "active": "Активна",
+      "inactive": "Неактивна"
+    },
+    "createModal": {
+      "title": "Создать автошколу",
+      "fields": {
+        "name": "Название автошколы",
+        "namePlaceholder": "Введите название",
+        "bin": "БИН (необязательно)",
+        "binPlaceholder": "12 цифр",
+        "phone": "Телефон автошколы",
+        "phonePlaceholder": "+7XXXXXXXXXX или 8XXXXXXXXXX",
+        "adminIin": "ИИН администратора",
+        "adminIinPlaceholder": "12 цифр",
+        "adminPhone": "Телефон администратора",
+        "adminPhonePlaceholder": "+7XXXXXXXXXX или 8XXXXXXXXXX",
+        "cities": "Города работы",
+        "citiesPlaceholder": "Выберите города"
+      },
+      "buttons": {
+        "create": "Создать",
+        "cancel": "Отмена"
+      },
+      "success": "Автошкола успешно создана",
+      "error": "Ошибка при создании автошколы"
+    }
+  },
+  "cities": {
+    "title": "Города",
+    "create": "Создать город",
+    "table": {
+      "nameRu": "Название (RU)",
+      "nameEn": "Название (EN)",
+      "timezone": "Часовой пояс",
+      "createdAt": "Дата создания",
+      "actions": "Действия"
+    },
+    "createModal": {
+      "title": "Создать город",
+      "fields": {
+        "nameRu": "Название на русском",
+        "nameRuPlaceholder": "Введите название",
+        "nameEn": "Название на английском",
+        "nameEnPlaceholder": "Enter name",
+        "nameKz": "Название на казахском",
+        "nameKzPlaceholder": "Атауын енгізіңіз",
+        "timezone": "Часовой пояс",
+        "timezonePlaceholder": "Asia/Almaty"
+      },
+      "buttons": {
+        "create": "Создать",
+        "cancel": "Отмена"
+      },
+      "success": "Город успешно создан",
+      "error": "Ошибка при создании города"
+    }
+  },
+  "locations": {
+    "title": "Автодромы",
+    "create": "Создать автодром",
+    "table": {
+      "name": "Название",
+      "address": "Адрес",
+      "city": "Город",
+      "createdAt": "Дата создания",
+      "actions": "Действия"
+    },
+    "createModal": {
+      "title": "Создать автодром",
+      "fields": {
+        "name": "Название автодрома",
+        "namePlaceholder": "Введите название",
+        "address": "Адрес",
+        "addressPlaceholder": "Введите адрес",
+        "city": "Город (необязательно)",
+        "cityPlaceholder": "Выберите город"
+      },
+      "buttons": {
+        "create": "Создать",
+        "cancel": "Отмена"
+      },
+      "success": "Автодром успешно создан",
+      "error": "Ошибка при создании автодрома"
+    }
+  },
+  "applications": {
+    "title": "Заявки автошкол",
+    "table": {
+      "schoolName": "Название школы",
+      "bin": "БИН",
+      "phone": "Телефон",
+      "contactPerson": "Контактное лицо",
+      "status": "Статус",
+      "createdAt": "Дата создания",
+      "processedAt": "Дата обработки",
+      "actions": "Действия"
+    },
+    "status": {
+      "pending": "Ожидает",
+      "approved": "Одобрена",
+      "rejected": "Отклонена"
+    },
+    "processModal": {
+      "title": "Обработать заявку",
+      "fields": {
+        "status": "Статус",
+        "notes": "Заметки (необязательно)",
+        "notesPlaceholder": "Введите заметки"
+      },
+      "buttons": {
+        "approve": "Одобрить",
+        "reject": "Отклонить",
+        "cancel": "Отмена"
+      },
+      "success": "Заявка успешно обработана",
+      "error": "Ошибка при обработке заявки"
+    },
+    "empty": "Нет заявок"
+  },
+  "admins": {
+    "title": "Системные админы",
+    "create": "Создать системного админа",
+    "table": {
+      "name": "ФИО",
+      "phone": "Телефон",
+      "email": "Email",
+      "iin": "ИИН",
+      "createdAt": "Дата создания",
+      "actions": "Действия"
+    },
+    "createModal": {
+      "title": "Создать системного админа",
+      "fields": {
+        "firstName": "Имя",
+        "firstNamePlaceholder": "Введите имя",
+        "lastName": "Фамилия",
+        "lastNamePlaceholder": "Введите фамилию",
+        "middleName": "Отчество",
+        "middleNamePlaceholder": "Введите отчество (необязательно)",
+        "phone": "Телефон",
+        "phonePlaceholder": "+7 (XXX) XXX-XX-XX",
+        "email": "Email",
+        "emailPlaceholder": "email@example.com",
+        "iin": "ИИН",
+        "iinPlaceholder": "12 цифр",
+        "password": "Пароль",
+        "passwordPlaceholder": "Минимум 6 символов"
+      },
+      "buttons": {
+        "create": "Создать",
+        "cancel": "Отмена"
+      },
+      "success": "Системный админ успешно создан",
+      "error": "Ошибка при создании системного админа"
+    }
+  },
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "success": "Успешно",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "view": "Просмотр",
+    "search": "Поиск",
+    "noData": "Нет данных",
+    "actions": "Действия",
+    "language": "Язык"
+  }
+}
+

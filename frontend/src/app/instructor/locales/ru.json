@@ -1,0 +1,272 @@
+{
+  "common": {
+    "back": "Назад",
+    "next": "Далее",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "save": "Сохранить",
+    "logout": "Выйти",
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "success": "Успешно",
+    "retry": "Повторить",
+    "select": "Выбрать",
+    "optional": "необязательно",
+    "from": "с",
+    "to": "по",
+    "applyFilters": "Применить фильтры",
+    "clearFilters": "Очистить фильтры",
+    "filters": "Фильтры",
+    "noPhone": "Нет телефона",
+    "today": "Сегодня",
+    "time": "Время",
+    "gearbox": {
+      "automatic": "Автомат",
+      "manual": "Механика"
+    }
+  },
+  "header": {
+    "today": "Сегодня",
+    "schedule": "Расписание",
+    "requests": "Заявки",
+    "sessions": "История",
+    "availability": "Доступность",
+    "pricing": "Цены",
+    "profile": "Профиль",
+    "notifications": "Уведомления",
+    "markAllAsRead": "Отметить всё прочитанным",
+    "allNotifications": "Все уведомления",
+    "language": "Язык"
+  },
+  "nav": {
+    "today": "Сегодня",
+    "schedule": "Расписание",
+    "requests": "Заявки",
+    "sessions": "Сессии",
+    "availability": "Доступность",
+    "profile": "Профиль"
+  },
+  "today": {
+    "pendingRequests": "Заявки ждут ответа",
+    "todayBookings": "Записей сегодня",
+    "freeSlots": "Окна без записей",
+    "cancelledToday": "Отменено сегодня",
+    "markAsDone": "Проведено",
+    "view": "Открыть",
+    "reschedule": "Перенести",
+    "cancel": "Отменить",
+    "accept": "Принять",
+    "reject": "Отклонить",
+    "proposeTime": "Предложить время",
+    "emptyState": "На сегодня пока ничего. Включите окна доступности или перейдите в «Заявки».",
+    "errorState": "Не удалось загрузить данные"
+  },
+  "schedule": {
+    "title": "Расписание",
+    "view": "Вид",
+    "week": "Неделя",
+    "month": "Месяц",
+    "addSlot": "Добавить слот",
+    "blockTime": "Заблокировать время",
+    "conflictError": "Конфликт времени. Выберите другое время.",
+    "emptyState": "Нет записей на выбранный период",
+    "recurringWindow": "Повторяющееся окно",
+    "blockVacation": "Заблокировать отпуск",
+    "filters": {
+      "location": "Место",
+      "gearbox": "Коробка передач",
+      "status": "Статус"
+    }
+  },
+  "requests": {
+    "title": "Заявки",
+    "table": {
+      "date": "Дата",
+      "student": "Студент",
+      "type": "Тип",
+      "location": "Место",
+      "deadline": "Срок ответа",
+      "actions": "Действия"
+    },
+    "filters": {
+      "status": "Статус",
+      "type": "Тип",
+      "location": "Место",
+      "date": "Дата",
+      "all": "Все",
+      "new": "Новые",
+      "pending": "В ожидании",
+      "single": "Разовое",
+      "package": "Пакет"
+    },
+    "actions": {
+      "selectAll": "Выбрать все",
+      "selected": "Выбрано {{count}}",
+      "bulkApprove": "Массовое одобрение",
+      "bulkReject": "Массовый отказ",
+      "reasonRequired": "Причина обязательна"
+    },
+    "cancelReason": {
+      "title": "Укажите причину отмены",
+      "placeholder": "Укажите причину отмены...",
+      "comment": "Комментарий",
+      "reasons": {
+        "busy": "Я занят в это время",
+        "studentRequest": "По запросу курсанта",
+        "other": "Другая причина"
+      }
+    },
+    "emptyState": "Нет заявок по выбранным фильтрам"
+  },
+  "sessions": {
+    "title": "История занятий",
+    "status": {
+      "done": "Проведено",
+      "no_show": "Неявка",
+      "cancelled": "Отменено"
+    },
+    "addComment": "Добавить комментарий",
+    "addCommentPlaceholder": "Комментарий к занятию...",
+    "emptyState": "Нет проведенных занятий",
+    "tabs": {
+      "upcoming": "Предстоящие",
+      "completed": "Завершенные"
+    }
+  },
+      "availability": {
+        "title": "Доступность",
+        "description": "Настройте ваше расписание и исключения для удобного управления временем",
+        "stats": {
+          "activeRules": "Активных правил",
+          "exceptions": "Исключений",
+          "locations": "Локаций"
+        },
+        "rules": "Правила",
+        "exceptions": "Исключения",
+        "addRule": "Добавить правило",
+        "addException": "Добавить исключение",
+        "emptyState": "Нет настроенных правил доступности",
+        "emptyRules": "Нет настроенных правил",
+        "emptyRulesDescription": "Создайте правило доступности, чтобы студенты могли записываться к вам",
+        "createFirstRule": "Создать первое правило",
+        "emptyExceptions": "Нет исключений",
+        "emptyExceptionsDescription": "Добавьте исключения для периодов, когда вы недоступны",
+        "recurring": "Повторяющиеся",
+        "rule": {
+          "title": "Правило #{{index}}",
+          "daysInWeek": "{{count}} дней в неделю • {{timeFrom}} - {{timeTo}}",
+          "days": "Дни",
+          "weekdays": {
+            "monday": "Понедельник",
+            "tuesday": "Вторник",
+            "wednesday": "Среда",
+            "thursday": "Четверг",
+            "friday": "Пятница",
+            "saturday": "Суббота",
+            "sunday": "Воскресенье"
+          },
+          "weekdaysShort": {
+            "mon": "Пн",
+            "tue": "Вт",
+            "wed": "Ср",
+            "thu": "Чт",
+            "fri": "Пт",
+            "sat": "Сб",
+            "sun": "Вс"
+          },
+          "timeFrom": "Время с",
+          "timeTo": "Время до",
+          "timeRange": "Время работы",
+          "from": "С",
+          "to": "До",
+          "dateRange": "Период",
+          "location": "Локация",
+          "selectLocation": "Выберите локацию",
+          "remove": "Удалить",
+          "add": "Добавить",
+          "save": "Сохранить правила",
+          "saving": "Сохранение..."
+        },
+        "exception": {
+          "title": "Исключение #{{index}}",
+          "unavailablePeriod": "Период недоступности",
+          "fromDate": "С даты",
+          "toDate": "По дату",
+          "reason": "Причина",
+          "reasonPlaceholder": "Отпуск, праздник, болезнь...",
+          "dateFrom": "Дата начала",
+          "dateTo": "Дата окончания",
+          "remove": "Удалить",
+          "add": "Добавить",
+          "save": "Сохранить исключения",
+          "saving": "Сохранение..."
+        }
+      },
+  "pricing": {
+    "title": "Цены",
+    "default": "По умолчанию",
+    "perLocation": "По местам",
+    "save": "Сохранить цены",
+    "emptyState": "Цены не настроены"
+  },
+  "profile": {
+    "title": "Профиль",
+    "personalInfo": "Личная информация",
+    "vehicle": "Автомобиль",
+    "locations": "Места работы",
+    "notifications": "Уведомления",
+    "logoutButton": "Выйти",
+    "personal": "Личные данные",
+    "fields": {
+      "name": "Имя",
+      "surname": "Фамилия",
+      "phone": "Телефон",
+      "email": "Email",
+      "make": "Марка",
+      "model": "Модель",
+      "year": "Год",
+      "plate": "Номер",
+      "defaultGearbox": "Коробка по умолчанию"
+    },
+    "phoneChangeNote": "Для изменения номера обратитесь к администратору",
+    "notificationChannels": {
+      "inApp": "В приложении",
+      "email": "Email",
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "status": {
+    "requested": "Заявка",
+    "approved": "Подтверждено",
+    "done": "Проведено",
+    "cancelled": "Отменено",
+    "no_show": "Неявка",
+    "late_cancel": "Поздняя отмена"
+  },
+  "messages": {
+    "approve": "Запись подтверждена.",
+    "reject": "Заявка отклонена.",
+    "propose": "Альтернативные слоты отправлены курсанту.",
+    "move": "Запись перенесена.",
+    "block": "Период заблокирован.",
+    "done": "Занятие отмечено как проведённое.",
+    "no_show": "Отмечено как неявка.",
+    "late_cancel": "Поздняя отмена зафиксирована.",
+    "pricing_saved": "Цены сохранены.",
+    "session_expired": "Сессия истекла. Войдите снова.",
+    "past_time_error": "Нельзя создавать или переносить слоты в прошлом",
+    "cancel_blocked": "Отменить нельзя менее чем за 24 часа до начала",
+    "reasonInstructorBusy": "Инструктор занят",
+    "reasonStudentRequest": "По просьбе студента",
+    "reasonOther": "Другое",
+    "commentSaved": "Комментарий сохранен"
+  },
+  "notifications": {
+    "newRequest": "Новая заявка от {{student}}",
+    "bookingConfirmed": "Запись с {{student}} подтверждена",
+    "requestCancelled": "Заявка от {{student}} отменена",
+    "upcomingReminder": "Через {{time}} занятие с {{student}}",
+    "empty": "Нет уведомлений"
+  }
+}
